@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharat District Weather</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-card">
+        <!-- Header -->
+        <div class="header">
+            <h2><i class="fa-solid fa-cloud-sun"></i> India District Weather</h2>
+            <p>Search any Indian district to get live temperature</p>
+        </div>
+
+        <!-- Search Bar Section -->
+        <div class="search-box">
+            <input type="text" id="district-input" placeholder="e.g. Indore, Thane, Patna..." autocomplete="off">
+            <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <!-- Error Message -->
+        <div id="error-msg" class="error-msg hidden">
+            <i class="fa-solid fa-circle-exclamation"></i> District not found. Check spelling or try another.
+        </div>
+
+        <!-- Weather Display Card -->
+        <div id="weather-display" class="weather-display">
+            <div class="badge" id="zone-badge">Central Zone</div>
+            
+            <h1 id="temperature">26°C</h1>
+            <h2 id="district-name">Indore</h2>
+            <h3 id="state-name">Madhya Pradesh</h3>
+            <p id="weather-desc">Patchy rain nearby</p>
+
+            <!-- Details Grid -->
+            <div class="info-grid">
+                <div class="info-item">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <span id="humidity">78%</span>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-wind"></i>
+                    <div>
+                        <span id="wind-speed">12 km/h</span>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
